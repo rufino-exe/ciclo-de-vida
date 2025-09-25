@@ -1,38 +1,86 @@
-.App {
-  text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+/* Estilo do corpo da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(135deg, #74b9ff 0%, #0984e3 100%);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+/* Container principal do contador */
+.contador-container {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 50px;
+    text-align: center;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+    min-width: 400px;
+    backdrop-filter: blur(10px);
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+/* Título do contador */
+.contador-container h2 {
+    color: #2d3436;
+    font-size: 2.8rem;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
 }
 
-.App-link {
-  color: #61dafb;
+/* Texto do contador */
+.contador-container p {
+    color: #636e72;
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+    font-weight: 400;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+/* Display do número */
+.contador-valor {
+    background: linear-gradient(135deg, #00b894, #00a085);
+    color: white;
+    font-size: 4rem;
+    font-weight: bold;
+    padding: 20px;
+    border-radius: 15px;
+    margin: 20px 0;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 20px rgba(0, 184, 148, 0.3);
+    min-width: 120px;
+    display: inline-block;
+}
+
+/* Botão incrementar */
+.btn-incrementar {
+    background: linear-gradient(135deg, #fd79a8, #e84393);
+    color: white;
+    border: none;
+    padding: 15px 30px;
+    font-size: 1.3rem;
+    font-weight: 600;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    box-shadow: 0 8px 20px rgba(232, 67, 147, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.btn-incrementar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 12px 25px rgba(232, 67, 147, 0.4);
+    background: linear-gradient(135deg, #e84393, #d63384);
+}
+
+.btn-incrementar:active {
+    transform: translateY(-1px);
+    box-shadow: 0 6px 15px rgba(232, 67, 147, 0.3);
 }
